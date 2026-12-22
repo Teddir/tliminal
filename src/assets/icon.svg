@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <rect x="0" y="0" width="1024" height="1024" rx="236" fill="#000000"/>
+  <!-- Outer subtle white frame echoing the pastel swatch card -->
+  <rect x="112" y="112" width="800" height="800" rx="188" fill="#ffffff" fill-opacity="0.06"/>
+  <!-- Entangled pastel trio from the tliminal palette -->
+  <circle cx="408" cy="442" r="196" fill="none" stroke="#c2f4ff" stroke-width="64"/>
+  <circle cx="616" cy="442" r="196" fill="none" stroke="#c6c0ff" stroke-width="64"/>
+  <circle cx="512" cy="614" r="168" fill="none" stroke="#b1ffc2" stroke-width="58"/>
+  <!-- White precision pointer core -->
+  <circle cx="512" cy="496" r="46" fill="#ffffff"/>
+</svg>
