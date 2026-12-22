@@ -16,6 +16,7 @@
   <a href="https://www.rust-lang.org"><img src="https://img.shields.io/badge/Rust-2024-c6c0ff?style=for-the-badge&labelColor=000000" alt="Rust" /></a>
   <img src="https://img.shields.io/badge/macOS-Host-ffffff?style=for-the-badge&labelColor=000000" alt="macOS Host" />
   <img src="https://img.shields.io/badge/Android-Remote-b1ffc2?style=for-the-badge&labelColor=000000" alt="Android Remote" />
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-ffffff?style=for-the-badge&labelColor=000000" alt="MIT License" /></a>
   <img src="https://img.shields.io/badge/LAN--Only-Zero%20Cloud-c2f4ff?style=for-the-badge&labelColor=000000" alt="LAN-Only" />
 </p>
 
@@ -288,7 +289,7 @@ If **tliminal** made your couch setup a little nicer, consider leaving a **⭐ s
 
 ## 📄 License
 
-No `LICENSE` file has been added to this repository yet. Please check back or open an issue before redistributing.
+Distributed under the **[MIT License](LICENSE)** — © 2026 Teddir.
 
 <div align="center">
   <br />

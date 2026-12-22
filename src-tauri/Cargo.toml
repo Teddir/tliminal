@@ -3,6 +3,7 @@ name = "tliminal"
 version = "0.1.0"
 description = "LAN-only remote trackpad, keyboard, dock, and media controller for Mac"
 authors = ["tliminal"]
+license = "MIT"
 edition = "2024"
 
 [lib]
