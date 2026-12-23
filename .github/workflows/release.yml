@@ -99,16 +99,17 @@ jobs:
           merge-multiple: true
 
       - name: List downloaded artifacts
-        run: ls -lh artifacts/
+        run: find artifacts -type f -exec ls -lh {} +
 
       - name: Create GitHub Release
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
+          mapfile -t FILES < <(find artifacts -type f)
           if gh release view "${GITHUB_REF_NAME}" --repo "${GITHUB_REPOSITORY}" >/dev/null 2>&1; then
-            gh release upload "${GITHUB_REF_NAME}" artifacts/* --repo "${GITHUB_REPOSITORY}" --clobber
+            gh release upload "${GITHUB_REF_NAME}" "${FILES[@]}" --repo "${GITHUB_REPOSITORY}" --clobber
           else
-            gh release create "${GITHUB_REF_NAME}" artifacts/* \
+            gh release create "${GITHUB_REF_NAME}" "${FILES[@]}" \
               --repo "${GITHUB_REPOSITORY}" \
               --title "${GITHUB_REF_NAME}" \
               --generate-notes
